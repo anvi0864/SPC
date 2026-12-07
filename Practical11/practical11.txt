@@ -1,0 +1,26 @@
+Experiment No. 11
+
+Aim: To write a C program to find the sum of first N natural numbers using a while loop.
+
+Concept Used:
+While loop, counter variable, accumulation of sum.
+
+Program:
+#include <stdio.h>
+
+int main() {
+    int n, i = 1, sum = 0;
+
+    printf("Enter n: ");
+    scanf("%d", &n);
+
+    while(i <= n)
+    {
+        sum = sum + i;
+        i++;
+    }
+
+    printf("Sum of first %d natural numbers = %d\n", n, sum);
+
+    return 0;
+}
