@@ -1,0 +1,49 @@
+Experiment No. 16
+
+Aim: To write C programs to print left-aligned and right-aligned star triangle patterns using nested loops.
+
+Concept Used:
+Nested for loops, iteration, pattern printing.
+
+Program 1:Left-Aligned Star Triangle
+#include <stdio.h>
+
+int main()
+{
+    int i, j;
+
+    for(i = 1; i <= 6; i++)
+    {
+        for(j = 1; j <= i; j++)
+        {
+            printf("* ");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+Program 2:Right-Aligned Star Trinagle
+
+#include <stdio.h>
+int main() {
+    int i, j, space;
+
+    for(i = 1; i <= 6; i++)
+    {
+        for(space = 1; space <= 6-i; space++)
+        {
+            printf("  ");
+        }
+
+        for(j = 1; j <= i; j++)
+        {
+            printf("* ");
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
