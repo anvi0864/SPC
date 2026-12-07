@@ -1,0 +1,16 @@
+Experiment No. 2
+Aim: To write a simple C program to print "Hello, C!" on the screen. To include comments, experiment with the main() function and basic syntax, and compile and run the program.
+
+Concept Used: The main() function is the entry point of a C program. The printf() function is used to display text on the screen.
+Comments are used to explain the code and are ignored by the compiler. Single-line comments are written using //, while multi-line comments are written using /* */.
+Every statement in C generally ends with a semicolon (;).
+Program:
+#include <stdio.h>
+
+int main()
+{
+    // Displaying a message on the screen
+    printf("Hello, C!");
+
+    return 0;
+}
