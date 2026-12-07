@@ -1,0 +1,31 @@
+Experiment No. 5
+ Aim:
+To declare variables of different types (int, float, char) and constants, assign values and print them. To experiment with naming conventions and scope.
+
+ Concept Used:
+Variables are named memory locations used to store data during program execution. In C, different data types are used to store different kinds of values.
+
+`int` stores integer values.
+`float` stores decimal values.
+`char` stores a single character.
+`const` is used to declare a constant whose value cannot be changed during program execution.
+
+Variable names must follow C naming rules. They can contain letters, digits and underscores, but cannot begin with a digit or contain spaces.
+
+ Program:
+#include <stdio.h>
+
+int main() {
+    int age = 18;
+    float percentage = 92.5;
+    char grade = 'A';
+    const int year = 2026;
+
+    printf("Age = %d\n", age);
+    printf("Percentage = %.2f\n", percentage);
+    printf("Grade = %c\n", grade);
+
+    printf("Year = %d\n", year);
+
+    return 0;
+}
