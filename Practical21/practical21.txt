@@ -1,0 +1,36 @@
+Experiment No. 21
+
+Aim: To write a C program to demonstrate different storage classes: auto, static, register and extern.
+
+Concept Used:
+Storage classes, scope, lifetime of variables, local and global variables.
+
+Program:
+#include <stdio.h>
+
+int globalVar = 100;
+
+void staticDemo()
+{
+    static int count = 0;
+    count++;
+
+    printf("Static variable = %d\n", count);
+}
+
+int main() {
+    auto int a = 10;
+    register int r = 20;
+
+    extern int globalVar;
+
+    printf("Auto variable = %d\n", a);
+    printf("Register variable = %d\n", r);
+    printf("Extern variable = %d\n", globalVar);
+
+    staticDemo();
+    staticDemo();
+    staticDemo();
+
+    return 0;
+}
