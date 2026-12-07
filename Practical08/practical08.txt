@@ -1,0 +1,30 @@
+Experiment No. 8
+
+Aim: To write a program using the ternary operator to find the maximum of three numbers and perform type casting between int, float, and char types.
+
+Concept Used:
+The ternary operator (?:) is a conditional operator used as a shortcut for if-else statements. It evaluates a condition and returns one of two values depending on whether the condition is true or false.
+
+Type casting is the process of converting a value from one data type to another. It can be performed explicitly by using the cast operator.
+
+Program:
+#include <stdio.h>
+
+int main() {
+    int a = 10, b = 25, c = 15;
+    int max;
+    float x = 5.75;
+    char ch = 'A';
+
+    max = (a > b) ? ((a > c) ? a : c) :
+
+    ((b > c) ? b : c);
+
+    printf("Maximum number = %d\n", max);
+
+    printf("Float to int = %d\n", (int)x);
+    printf("Int to float = %.2f\n", (float)a);
+    printf("Char to int = %d\n", (int)ch);
+
+    return 0;
+}
