@@ -1,0 +1,12 @@
+Experiment No. 1
+Aim: Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+Concept Used: C is a structured, general-purpose programming language. A C program consists of header files, the main() function, declarations and executable statements.
+The #include directive is used to include header files in a program. The main() function is the starting point of program execution. The printf() function is used to display output on the screen.
+Compilation is the process of converting source code into machine-readable instructions so that the computer can execute the program.
+Program:
+#include <stdio.h>
+
+int main() {
+    printf("Hello, World!");
+    return 0;
+}
